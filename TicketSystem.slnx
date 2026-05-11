@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TicketApi/TicketApi.csproj" />
+  <Project Path="TicketApp.Shared/TicketApp.Shared.csproj" />
+  <Project Path="TicketApp.Web/TicketApp.Web.csproj" />
+  <Project Path="TicketPrintAgent/TicketPrintAgent.csproj" />
+</Solution>
